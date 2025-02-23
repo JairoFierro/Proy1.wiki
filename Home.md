@@ -13,7 +13,9 @@ Datos de prueba con la columna adicional de la etiqueta asignada:
 [fake_news_test2.csv](https://github.com/user-attachments/files/18926722/fake_news_test2.csv)
 
 Video:
+https://youtu.be/ktZqH-AruNc
 
+Notebook: https://github.com/JairoFierro/Proy1/blob/regresion-logistica/proyecto1.ipynb
 Sección 5.
 
 
