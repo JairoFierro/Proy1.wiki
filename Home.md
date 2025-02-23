@@ -16,6 +16,7 @@ Video:
 https://youtu.be/ktZqH-AruNc
 
 Notebook: https://github.com/JairoFierro/Proy1/blob/regresion-logistica/proyecto1.ipynb
+
 Sección 5.
 
 
