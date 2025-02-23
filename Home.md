@@ -12,6 +12,7 @@ Entregable del documento:
 Datos de prueba con la columna adicional de la etiqueta asignada:
 [fake_news_test2.csv](https://github.com/user-attachments/files/18926722/fake_news_test2.csv)
 
+Video:
 
 Sección 5.
 
