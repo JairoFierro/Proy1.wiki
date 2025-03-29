@@ -39,7 +39,7 @@
 **Solución**: Ajuste de hiperparámetros con GridSearchCV
 
 ### Marcos España
-**Rol**: Ingeniero Frontend,Ingeniero de software 
+**Rol**: Ingeniero Frontend,Ingeniero de software  
 **Tareas principales**:
 - Diseño de interfaz web responsive
 - Creación de video explicativo
