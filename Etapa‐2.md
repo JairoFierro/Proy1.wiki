@@ -56,9 +56,9 @@
 ## 📊 Evaluación de Contribuciones
 
 **Distribución de puntos** (Total: 100):
-- Felipe Jaimes: 33.33 puntos
-- Jairo Fierro: 33.33 puntos
-- Marcos España: 33.33 puntos
+- Felipe Jaimes: 28 puntos
+- Jairo Fierro: 36 puntos
+- Marcos España: 36 puntos
 
 **Criterios de evaluación**:
 - Compromiso con plazos (30%)
