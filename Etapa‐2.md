@@ -4,11 +4,11 @@
 ### 🔗 Enlaces Directos a los Archivos
 
 **Código Fuente**:
-- 🐍 [API Principal (main.py)](https://raw.githubusercontent.com/JairoFierro/Proy1/main/api/main.py) - Implementación completa de los endpoints `/predict` y `/retrain`
+- 🐍 [API Principal (main.py)](https://github.com/JairoFierro/Proy1/blob/main/api/main.py) - Implementación completa de los endpoints `/predict` y `/retrain`
 
 **Datos de Prueba**:
-- 📊 [Dataset INTENTO.csv](https://raw.githubusercontent.com/JairoFierro/Proy1/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
-- 📅 [noticias_prueba_con_fecha.csv](https://raw.githubusercontent.com/JairoFierro/Proy1/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
+- 📊 [Dataset INTENTO.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
+- 📅 [noticias_prueba_con_fecha.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
 ## 🎥 Recursos Adicionales  
 - **Video de presentación**: [Ver en YouTube](https://youtu.be/ktZqH-AruNc)  
 - **Notebook del modelo**: [Código en GitHub](https://github.com/JairoFierro/Proy1/blob/regresion-logistica/proyecto1.ipynb)  
