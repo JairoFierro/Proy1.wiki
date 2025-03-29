@@ -1,1 +1,78 @@
-asd
+# Reporte de Trabajo en Equipo - Etapa 2
+
+## 👥 Distribución de Roles y Tareas
+
+### Felipe Jaimes 
+**Rol**: Líder de Proyecto + Ingeniero Backend  
+**Tareas principales**:
+- Desarrollo de API con FastAPI (endpoints /predict y /retrain)
+- Coordinación de reuniones y entregas
+- Documentación técnica
+
+**Horas invertidas**: 25 horas  
+**Reto principal**: Inconsistencias en formato JSON  
+**Solución**: Implementación de schema de respuesta estandarizado
+
+### Jairo Fierro
+**Rol**: Ingeniero de Datos  
+**Tareas principales**:
+- Optimización del modelo Random Forest
+- Implementación de reentrenamiento batch
+- Validación de calidad de datos
+
+**Horas invertidas**: 30 horas  
+**Reto principal**: Overfitting en reentrenamiento  
+**Solución**: Ajuste de hiperparámetros con GridSearchCV
+
+### Marcos España
+**Rol**: Ingeniero Frontend + Multimedia  
+**Tareas principales**:
+- Diseño de interfaz web responsive
+- Creación de video explicativo
+- Pruebas de usabilidad
+
+**Horas invertidas**: 28 horas  
+**Reto principal**: Compatibilidad entre navegadores  
+**Solución**: Implementación con Bootstrap
+
+## 📊 Evaluación de Contribuciones
+
+**Distribución de puntos** (Total: 100):
+- Felipe Jaimes: 34 puntos
+- Jairo Fierro: 33 puntos
+- Marcos España: 33 puntos
+
+**Criterios de evaluación**:
+- Compromiso con plazos (30%)
+- Calidad técnica (40%)
+- Trabajo colaborativo (30%)
+
+**Áreas de mejora**:
+1. Implementar sistema de autenticación para la API
+2. Añadir pruebas unitarias automatizadas
+3. Mejorar documentación en Wiki del proyecto
+
+## 🗓 Cronograma de Reuniones
+
+**Reunión de Lanzamiento** (05/03/2025)
+- Definición de objetivos para Etapa 2
+- Asignación de tareas basada en habilidades
+
+**Reuniones de Seguimiento** (12/03 y 19/03/2025)
+- Revisión de avances técnicos
+- Solución de bloqueos
+- Ajustes de planificación
+
+**Reunión de Finalización** (28/03/2025)
+- Integración final de componentes
+- Revisión de calidad
+- Preparación de materiales de entrega
+
+## 📌 Lecciones Aprendidas
+
+- La **comunicación constante** fue clave para resolver problemas rápidamente
+- El uso de **herramientas especializadas** (FastAPI, Bootstrap) aceleró el desarrollo
+- Necesidad de **mejorar procesos** de testing para la siguiente etapa
+
+> "El trabajo en equipo hizo posible superar los desafíos técnicos en tiempo récord" - Equipo 2025-10
+
