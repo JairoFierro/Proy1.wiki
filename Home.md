@@ -1,2 +1,3 @@
-Proyecto 1:
-[Ir a Etapa 1](./Etapa‐1)
+# Proyecto 1
+## 📂 Contenido
+- [Etapa 1: Implementación y Entregables](./Etapa‐1)
