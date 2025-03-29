@@ -1,8 +1,7 @@
 # 📌 Etapa 2: Implementación y Entregables
 ## 📦 Entregables Técnicos
 
-### 🔗 Enlaces Directos a los Archivos
-
+### 🔗 Enlaces Directos a los Archivos  
 **Código Fuente**:
 - 🐍 [API Principal (main.py)](https://github.com/JairoFierro/Proy1/blob/main/api/main.py) - Implementación completa de los endpoints `/predict` y `/retrain`  
 **Documentación Técnica**:
