@@ -5,7 +5,8 @@
 
 **Código Fuente**:
 - 🐍 [API Principal (main.py)](https://github.com/JairoFierro/Proy1/blob/main/api/main.py) - Implementación completa de los endpoints `/predict` y `/retrain`
-
+**Documentación Técnica**:
+- 📂 [Definiciones de reentrenamiento.docx](https://github.com/JairoFierro/Proy1/blob/main/Definiciones%20de%20reentrenamiento.docx) - Explicación detallada de los métodos de reentrenamiento implementados
 **Datos de Prueba**:
 - 📊 [Dataset INTENTO.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
 - 📅 [noticias_prueba_con_fecha.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
