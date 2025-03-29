@@ -16,7 +16,7 @@
 ## 👥 Distribución de Roles y Tareas
 
 ### Felipe Jaimes 
-**Rol**: Líder de Proyecto + Ingeniero Backend  
+**Rol**: Líder de Proyecto + Ingeniero de software  
 **Tareas principales**:
 - Desarrollo de API con FastAPI (endpoints /predict y /retrain)
 - Coordinación de reuniones y entregas
@@ -27,22 +27,24 @@
 **Solución**: Implementación de schema de respuesta estandarizado
 
 ### Jairo Fierro
-**Rol**: Ingeniero de Datos  
+**Rol**: Ingeniero de Datos, Ingeniero de software  
 **Tareas principales**:
 - Optimización del modelo Random Forest
 - Implementación de reentrenamiento batch
 - Validación de calidad de datos
+- Desarrollo de API con FastAPI (endpoints /predict y /retrain)
 
 **Horas invertidas**: 30 horas  
 **Reto principal**: Overfitting en reentrenamiento  
 **Solución**: Ajuste de hiperparámetros con GridSearchCV
 
 ### Marcos España
-**Rol**: Ingeniero Frontend
+**Rol**: Ingeniero Frontend,Ingeniero de software 
 **Tareas principales**:
 - Diseño de interfaz web responsive
 - Creación de video explicativo
 - Pruebas de usabilidad
+- Desarrollo de API con FastAPI (endpoints /predict y /retrain)
 
 **Horas invertidas**: 28 horas  
 **Reto principal**: Compatibilidad entre navegadores  
