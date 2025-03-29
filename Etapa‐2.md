@@ -38,7 +38,7 @@
 **Solución**: Ajuste de hiperparámetros con GridSearchCV
 
 ### Marcos España
-**Rol**: Ingeniero Frontend + Multimedia  
+**Rol**: Ingeniero Frontend
 **Tareas principales**:
 - Diseño de interfaz web responsive
 - Creación de video explicativo
@@ -83,9 +83,9 @@
 
 ## 📌 Lecciones Aprendidas
 
-- La **comunicación constante** fue clave para resolver problemas rápidamente
-- El uso de **herramientas especializadas** (FastAPI, Bootstrap) aceleró el desarrollo
-- Necesidad de **mejorar procesos** de testing para la siguiente etapa
+- La comunicación constante fue clave para resolver problemas rápidamente
+- El uso de herramientas especializadasm (FastAPI, Bootstrap) aceleró el desarrollo
+- Necesidad de mejorar procesos de testing para la siguiente etapa
 
-> "El trabajo en equipo hizo posible superar los desafíos técnicos en tiempo récord" - Equipo 2025-10
+> "El trabajo en equipo hizo posible superar los desafíos técnicos en tiempo récord" 
 
