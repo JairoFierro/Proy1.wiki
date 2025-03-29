@@ -8,8 +8,8 @@
 **Documentación Técnica**:
 - 📂 [Definiciones de reentrenamiento.docx](https://github.com/JairoFierro/Proy1/raw/refs/heads/main/Definiciones%20de%20reentrenamiento.docx) - Explicación detallada de los métodos de reentrenamiento implementados
 **Datos de Prueba**:
-- 📊 [Dataset INTENTO.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
-- 📅 [noticias_prueba_con_fecha.csv](https://github.com/JairoFierro/Proy1/blob/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
+- 📊 [Dataset INTENTO.csv](https://github.com/JairoFierro/Proy1/raw/refs/heads/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
+- 📅 [noticias_prueba_con_fecha.csv](https://github.com/JairoFierro/Proy1/raw/refs/heads/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
 ## 🎥 Recursos Adicionales  
 - **Video de presentación**: [Ver en YouTube](https://youtu.be/ktZqH-AruNc)  
 - **Notebook del modelo**: [Código en GitHub](https://github.com/JairoFierro/Proy1/blob/regresion-logistica/proyecto1.ipynb)  
