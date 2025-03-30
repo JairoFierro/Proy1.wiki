@@ -13,7 +13,7 @@
 - 📊 [Dataset INTENTO.csv](https://github.com/JairoFierro/Proy1/raw/refs/heads/main/Data/INTENTO.csv) - Datos procesados para entrenamiento
 - 📅 [noticias_prueba_con_fecha.csv](https://github.com/JairoFierro/Proy1/raw/refs/heads/main/Data/noticias_prueba_con_fecha.csv) - Dataset con timestamps para validación temporal
 ## 🎥 Recursos Adicionales  
-- **Video de presentación**: [Ver en YouTube](https://youtu.be/ktZqH-AruNc)  
+- **Video de presentación**: [Ver en YouTube](https://youtu.be/Aa-eVEIjW6s)  
 - **Notebook del modelo**: [Código en GitHub](https://github.com/JairoFierro/Proy1/blob/regresion-logistica/proyecto1.ipynb)  
 
 ## 👥 Distribución de Roles y Tareas
